@@ -1,0 +1,9 @@
+{
+  "name": "math-flash",
+  "private": true,
+  "type": "module",
+  "description": "Math fact flashcards. No build step: the app is the files in this folder.",
+  "scripts": {
+    "test": "node tests/facts.test.mjs"
+  }
+}
